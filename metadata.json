@@ -1,0 +1,8 @@
+{
+  "name": "Oxshott Fencing | Experienced Specialists v3.0.4",
+  "description": "An application that displays its version number.",
+  "version": "3.0.4",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
